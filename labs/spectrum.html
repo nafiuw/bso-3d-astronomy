@@ -1,0 +1,116 @@
+<!-- Copyright Nafiuw Ebna Nebir -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Interactive 3D Electromagnetic Spectrum Explorer, Doppler Shift, and Multi-Messenger Astronomy Lab." />
+  <meta name="author" content="Nafiuw Ebna Nebir" />
+  <meta name="copyright" content="Copyright Nafiuw Ebna Nebir" />
+  <title>Electromagnetic Spectrum Explorer - BSO 3D Astronomy Lab</title>
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.169.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.169.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="brand"><span class="brand-mark" aria-hidden="true">3D</span><span>BSO 3D Astronomy Lab</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="spectrum.html" aria-current="page">EM Spectrum</a>
+        <a href="spectroscopy.html">Spectroscopy</a>
+        <a href="disk-gravity.html">Disk &amp; Gravity</a>
+        <a href="earth-vr.html">Earth VR</a>
+        <a href="../challenge.html">Challenge Mode</a>
+        <a href="../references.html">References</a>
+      </nav>
+      <div class="header-actions">
+        <button id="open-starmap-btn" type="button" class="btn btn-sm">Star Map</button>
+        <button id="toggle-reduced-motion" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Reduced Motion</button>
+        <button id="toggle-low-perf" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Low-Perf Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-container">
+    <div class="badge-row">
+      <span class="badge badge-unit">Unit 8: Multi-Messenger Astronomy</span>
+      <span class="badge badge-science">Scientifically Constrained: Relativistic Doppler &amp; EM Bands</span>
+      <span class="badge badge-aid">Visualization Aid: Compressed 3D Wave Scale</span>
+    </div>
+    <h1>Electromagnetic Spectrum Explorer &amp; Doppler Shift</h1>
+    <p>Move from radio waves to gamma rays, vary relative source velocity to observe redshift and blueshift, and compare all four cosmic messengers.</p>
+
+    <div class="lab-layout">
+      <section class="viewport-card" aria-label="3D Electromagnetic Spectrum viewport">
+        <div id="scene-canvas" class="canvas-host"></div>
+        <div id="scene-caption" class="caption-bar" aria-live="polite">Loading 3D simulation...</div>
+      </section>
+
+      <aside class="control-drawer" aria-label="Simulation controls">
+        <div class="control-group">
+          <label class="control-label" for="em-band-slider">
+            <span>Electromagnetic Band</span>
+            <span id="band-name-val" class="control-value">Visible Light</span>
+          </label>
+          <input id="em-band-slider" type="range" min="0" max="5" step="1" value="2" aria-label="Select electromagnetic spectrum band from radio to gamma rays" />
+          <div class="telemetry-grid">
+            <div class="telemetry-box"><span class="label">Wavelength</span><span id="wavelength-val" class="value">~5 x 10^-7 m</span></div>
+            <div class="telemetry-box"><span class="label">Frequency</span><span id="freq-val" class="value">~6 x 10^14 Hz</span></div>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label class="control-label" for="doppler-slider">
+            <span>Relative Source Velocity (v/c)</span>
+            <span id="doppler-val" class="control-value">+0.00c</span>
+          </label>
+          <input id="doppler-slider" type="range" min="-0.6" max="0.6" step="0.02" value="0" aria-label="Adjust source velocity from approaching to receding" />
+          <div class="telemetry-grid">
+            <div class="telemetry-box"><span class="label">Doppler Shift</span><span id="shift-status-val" class="value">Rest frame</span></div>
+            <div class="telemetry-box"><span class="label">Lorentz Factor (gamma)</span><span id="gamma-val" class="value">1.000</span></div>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h3 style="margin-bottom:8px;">Unit 8 Multi-Messenger Overlay</h3>
+          <p style="font-size:0.86rem;">Toggle spacetime ripples (Gravitational Waves), straight-line Neutrinos, and magnetically deflected Cosmic Rays.</p>
+          <button id="toggle-messengers" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Show All 4 Cosmic Messengers</button>
+        </div>
+
+        <div class="control-group">
+          <p style="font-size:0.84rem;margin:0;">
+            <strong>Keyboard Controls:</strong> Focus the 3D canvas and use Arrow keys to orbit, plus (+) or minus (-) to zoom.
+          </p>
+        </div>
+      </aside>
+    </div>
+
+    <section class="quiz-section" aria-labelledby="lab-quiz-title">
+      <h2 id="lab-quiz-title">Lab 1 Challenge Check (Unit 8)</h2>
+      <div id="lab-quiz-host"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Copyright Nafiuw Ebna Nebir.</span>
+      <span><a href="../index.html">Back to Observatory Hub</a> | <a href="../references.html">References</a></span>
+    </div>
+  </footer>
+
+  <script type="module" src="../js/scenes/spectrumScene.js"></script>
+</body>
+</html>

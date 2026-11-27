@@ -1,0 +1,136 @@
+<!-- Copyright Nafiuw Ebna Nebir -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Interactive 3D Astronomy and WebXR Learning Site for Bangladesh Space Olympiad Season 4 Secondary Final Round (Units 5 to 8)." />
+  <meta name="author" content="Nafiuw Ebna Nebir" />
+  <meta name="copyright" content="Copyright Nafiuw Ebna Nebir" />
+  <title>BSO Season 4 - Interactive 3D Astronomy Observatory</title>
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="BSO 3D Astronomy Observatory Home">
+        <span class="brand-mark" aria-hidden="true">3D</span>
+        <span>BSO 3D Astronomy Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="labs/spectrum.html">EM Spectrum</a>
+        <a href="labs/spectroscopy.html">Spectroscopy</a>
+        <a href="labs/disk-gravity.html">Disk &amp; Gravity</a>
+        <a href="labs/earth-vr.html">Earth VR</a>
+        <a href="challenge.html">Challenge Mode</a>
+        <a href="references.html">References</a>
+      </nav>
+      <div class="header-actions">
+        <button id="open-starmap-btn" type="button" class="btn btn-sm" aria-label="Open constellation navigation star map">Star Map</button>
+        <button id="toggle-reduced-motion" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Reduced Motion</button>
+        <button id="toggle-low-perf" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Low-Perf Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-container">
+    <section class="hero" aria-labelledby="hero-heading">
+      <span class="hero-eyebrow">Bangladesh Space Olympiad Season 4 - Secondary Category (Units 5 to 8)</span>
+      <h1 id="hero-heading">Explore Relativity, Black Holes, and Multi-Messenger Astronomy in 3D</h1>
+      <p style="max-width:74ch;">
+        An interactive, static Three.js and WebXR learning studio built strictly around the BSO Season 4 Secondary Final Round syllabus. Inspect real-time simulations, verify formulas from the official lecture notes, and test yourself with Olympiad-pattern challenges.
+      </p>
+      <div class="hero-actions">
+        <button id="start-tour-btn" type="button" class="btn btn-primary">Start Guided Cosmic Tour</button>
+        <a href="labs/earth-vr.html" class="btn btn-vr">Launch WebXR Earth VR</a>
+        <a href="challenge.html" class="btn">Open Challenge Mode</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="labs-heading" style="margin-bottom:32px;">
+      <h2 id="labs-heading">Interactive 3D Simulation Labs</h2>
+      <div class="card-grid">
+        <article class="card">
+          <div class="badge-row">
+            <span class="badge badge-unit">Unit 8</span>
+            <span class="badge badge-science">3D Wave + Doppler</span>
+          </div>
+          <h3>1. Electromagnetic Spectrum Explorer</h3>
+          <p>Travel from radio waves to gamma rays, adjust relativistic velocity to observe Doppler redshift and blueshift, and toggle all four cosmic messengers.</p>
+          <div style="margin-top:auto;">
+            <a href="labs/spectrum.html" class="btn btn-primary btn-sm">Open Spectrum Lab</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="badge-row">
+            <span class="badge badge-unit">Units 5 &amp; 8</span>
+            <span class="badge badge-science">Live Spectroscope</span>
+          </div>
+          <h3>2. Stellar Spectroscopy Lab</h3>
+          <p>Control stellar temperature and elemental composition (Hydrogen, Helium, Sodium, Calcium) to inspect absorption and emission lines with relativistic Lorentz telemetry.</p>
+          <div style="margin-top:auto;">
+            <a href="labs/spectroscopy.html" class="btn btn-primary btn-sm">Open Spectroscopy Lab</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="badge-row">
+            <span class="badge badge-unit">Units 6 &amp; 7</span>
+            <span class="badge badge-aid">Accretion + Horizon</span>
+          </div>
+          <h3>3. Solar System Formation &amp; Black Hole Gravity</h3>
+          <p>Scrub through an InstancedMesh protoplanetary accretion disk, then inspect Schwarzschild radius, the 1.5 Rs photon sphere, and horizon tidal forces.</p>
+          <div style="margin-top:auto;">
+            <a href="labs/disk-gravity.html" class="btn btn-primary btn-sm">Open Disk &amp; Gravity Lab</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="badge-row">
+            <span class="badge badge-unit">Units 5, 6 &amp; 8</span>
+            <span class="badge badge-science">WebXR Ready</span>
+          </div>
+          <h3>4. Earth as a Planet in VR</h3>
+          <p>Inspect Earth in desktop 3D or WebXR VR with toggleable crust, atmosphere/ozone, thermal climate map, relativistic GPS orbit clocks, and 15 km muon showers.</p>
+          <div style="margin-top:auto;">
+            <a href="labs/earth-vr.html" class="btn btn-vr btn-sm">Open Earth VR Lab</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="progress-heading" style="margin-bottom:32px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <h2 id="progress-heading" style="margin:0;">Student Progress Tracker &amp; Badges</h2>
+        <button id="reset-progress-btn" type="button" class="btn btn-sm">Reset Local Progress</button>
+      </div>
+      <p id="progress-summary-text" style="margin:4px 0;">Loading local progress...</p>
+      <div class="progress-track" role="progressbar" aria-label="Overall learning progress">
+        <div id="progress-bar-fill" class="progress-fill" style="width:0%;"></div>
+      </div>
+      <div id="home-badges-grid" class="card-grid" style="margin-bottom:0;"></div>
+    </section>
+
+    <section aria-labelledby="syllabus-heading">
+      <h2 id="syllabus-heading">BSO Season 4 Final Round Syllabus Scope (Units 5 to 8)</h2>
+      <div id="syllabus-cards" class="card-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Copyright Nafiuw Ebna Nebir. All content, source code, visual assets, documentation, and quiz material are protected.</span>
+      <span>Static Three.js + WebXR Build | <a href="references.html">Scientific References &amp; Accuracy</a></span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/pages/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+{
+  "copyright": "Copyright Nafiuw Ebna Nebir",
+  "tourTitle": "BSO Season 4 Guided Cosmic Tour",
+  "stops": [
+    {
+      "id": "stop-1",
+      "title": "1. Electromagnetic Spectrum and Multi-Messenger Astronomy",
+      "page": "labs/spectrum.html",
+      "unit": "Unit 8",
+      "summary": "Travel from radio waves to gamma rays, test relativistic Doppler shift on a moving galaxy, and toggle the four cosmic messengers (light, gravitational waves, neutrinos, and cosmic rays).",
+      "focusTip": "Try sliding the wavelength control from Radio to Gamma Ray and observe how frequency rises while wavelength shortens."
+    },
+    {
+      "id": "stop-2",
+      "title": "2. Stellar Spectroscopy and Relativistic Light Lab",
+      "page": "labs/spectroscopy.html",
+      "unit": "Units 5 and 8",
+      "summary": "Adjust stellar temperature and elemental composition to inspect real-time absorption and emission lines, then test how high relative velocity shifts wavelengths while keeping vacuum light speed fixed at c.",
+      "focusTip": "Switch between Hydrogen, Helium, Sodium, and Calcium to compare labeled Fraunhofer and Balmer reference lines."
+    },
+    {
+      "id": "stop-3",
+      "title": "3. Protoplanetary Disk, Spacetime Curvature, and Black Holes",
+      "page": "labs/disk-gravity.html",
+      "unit": "Units 6 and 7",
+      "summary": "Scrub through protoplanetary disk accretion, then switch to Black Hole Horizon mode to compare Schwarzschild radius, the 1.5 Rs photon sphere, gravitational lensing, and tidal spaghettification.",
+      "focusTip": "Check the Scientific Model badge to distinguish simplified visualization aids from exact syllabus equations."
+    },
+    {
+      "id": "stop-4",
+      "title": "4. Earth as a Planet and Relativistic Orbit in VR",
+      "page": "labs/earth-vr.html",
+      "unit": "Units 5, 6, and 8",
+      "summary": "Inspect Earth in desktop 3D or WebXR VR with toggleable crust, atmosphere/ozone, climate thermal map, GPS relativistic orbit clocks (+38 us/day net), and 15 km cosmic-ray muon air showers.",
+      "focusTip": "Use Enter VR on a compatible headset, or drag and use keyboard arrows on desktop and mobile."
+    },
+    {
+      "id": "stop-5",
+      "title": "5. BSO Season 4 Challenge Mode",
+      "page": "challenge.html",
+      "unit": "Units 5 to 8",
+      "summary": "Test your mastery with MCQs, 2-sentence short questions, and 5-mark research problems patterned directly on the BSO Season 4 Secondary Final Round exam.",
+      "focusTip": "Earn all four lab badges to unlock the BSO Final Round Scholar badge."
+    }
+  ]
+}

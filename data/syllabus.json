@@ -1,0 +1,102 @@
+{
+  "copyright": "Copyright Nafiuw Ebna Nebir",
+  "project": "BSO Season 4 Interactive 3D Astronomy Learning Site",
+  "category": "Secondary Category (Classes 8 to 10)",
+  "sourcePolicy": "Slides for Chapters 5 to 8 determine topic scope; the BSO Season 4 Final Round Lecture Note and Secondary Category Book confirm scientific accuracy.",
+  "units": [
+    {
+      "unit": 5,
+      "title": "The Universal Speed Limit - Special Relativity",
+      "labId": "spectroscopy",
+      "secondaryLabId": "spectrum",
+      "topics": [
+        "5.1 The Two Postulates: Principle of Relativity and Constancy of the Speed of Light (c = 299,792,458 m/s)",
+        "5.2 The Lorentz Factor: gamma = 1 / sqrt(1 - v^2/c^2), hockey-stick curve, universal speed limit",
+        "5.3 Time Dilation (Delta t = gamma Delta tau), Twin Paradox, Cosmic-Ray Muons, Length Contraction (L = L0 / gamma)",
+        "5.4 Relativistic Momentum (p = gamma m0 v), Total Energy (E = gamma m0 c^2), Kinetic Energy (K = (gamma - 1) m0 c^2), Mass-Energy Equivalence (E0 = m c^2)"
+      ],
+      "keyEquations": [
+        "c = 299,792,458 m/s",
+        "gamma = 1 / sqrt(1 - v^2/c^2)",
+        "Delta t = gamma * Delta tau",
+        "L = L0 / gamma (parallel to motion only)",
+        "p = gamma * m0 * v",
+        "E = gamma * m0 * c^2",
+        "K = (gamma - 1) * m0 * c^2",
+        "E0 = m0 * c^2"
+      ],
+      "misconceptionsCorrected": [
+        "Light speed does not add to rocket speed (0.99c rocket firing laser still yields c for all inertial observers).",
+        "Rest mass m0 remains constant; modern physics avoids the older term relativistic mass.",
+        "Length contraction occurs only along the direction of relative motion; perpendicular dimensions remain unchanged."
+      ]
+    },
+    {
+      "unit": 6,
+      "title": "General Relativity and Gravitational Effects",
+      "labId": "disk-gravity",
+      "secondaryLabId": "earth-vr",
+      "topics": [
+        "6.1 Spacetime Curvature: 4D Minkowski spacetime, gravity as geometry, geodesics, limits of the trampoline analogy",
+        "6.2 Gravitational Lensing: Einstein Ring (theta_E), Einstein Cross (4 images from uneven lens), Microlensing light-curve planetary blip",
+        "6.3 Historic Proof and Modern Applications: 1919 Sobral and Principe solar eclipse test, Weak Lensing and Dark Matter (Bullet Cluster)",
+        "6.4 Gravitational Time Dilation: tau = gamma_g * t, Clock A (200 km) vs Clock B (35,786 km GEO), GPS relativistic corrections (+45.7 us GR, -7.2 us SR, net +38 us/day)"
+      ],
+      "keyEquations": [
+        "theta_E = sqrt((4GM / c^2) * (D_LS / (D_L * D_S)))",
+        "gamma_g = sqrt(1 - 2GM / (r * c^2))",
+        "tau = gamma_g * t"
+      ],
+      "misconceptionsCorrected": [
+        "Mass, energy, pressure, and momentum all curve 4D spacetime, not just mass alone.",
+        "The trampoline analogy is a 2D visualization aid in Earth's gravity, not literal 4D spacetime.",
+        "Gravitational lensing is spacetime curvature, not optical refraction through glass or air."
+      ]
+    },
+    {
+      "unit": 7,
+      "title": "Black Holes and The Event Horizon",
+      "labId": "disk-gravity",
+      "secondaryLabId": "spectroscopy",
+      "topics": [
+        "7.1 Geometry of a Black Hole: Singularity, Event Horizon, Photon Sphere (1.5 Rs), Accretion Disk and Black Hole Shadow (M87*, Sgr A*)",
+        "7.2 Schwarzschild Radius: Rs = 2GM/c^2 (Sun approx 2.95 km, Earth approx 8.87 mm, Rs proportional to M)",
+        "7.3 Spaghettification and Tidal Forces: Radial stretching and transverse compression, Delta a approx 2GML/r^3",
+        "7.4 Counterintuitive Role of Size: At horizon Delta a_h approx Lc^6 / (4G^2 M^2), scaling as 1/M^2; Hawking Radiation (1974)"
+      ],
+      "keyEquations": [
+        "Rs = 2GM / c^2",
+        "r_photon = 1.5 * Rs (non-rotating)",
+        "Delta a approx 2GML / r^3",
+        "Delta a_h approx Lc^6 / (4G^2 M^2)"
+      ],
+      "misconceptionsCorrected": [
+        "Black holes are not cosmic vacuum cleaners: replacing the Sun with a 1 solar-mass black hole leaves Earth's orbit unchanged.",
+        "Supermassive black holes have gentler tidal forces at their event horizons than stellar-mass black holes (Delta a_h scales as 1/M^2).",
+        "In EHT images we observe emission from surrounding hot gas and the dark shadow, not the singularity itself."
+      ]
+    },
+    {
+      "unit": 8,
+      "title": "Multi-Messenger Astronomy",
+      "labId": "spectrum",
+      "secondaryLabId": "earth-vr",
+      "topics": [
+        "8.1 The Four Cosmic Messengers: Electromagnetic Radiation (Radio to Gamma Ray), Gravitational Waves, Neutrinos, Cosmic Rays",
+        "8.2 Neutrino Astronomy: Ghost particles, solar core escape (8 min vs 100,000 yr photons), supernova early warning (99% energy), IceCube Cherenkov light",
+        "8.3 Gamma-Ray Bursts: Long GRBs (>= 2 s, Wolf-Rayet collapsars) vs Short GRBs (< 2 s, compact binary mergers, kilonovae, r-process heavy elements, GW170817)",
+        "8.4 Cosmic Rays: Charged particles deflected by magnetic fields, Fermi acceleration, UHECRs (> 6 x 10^19 eV), Extensive Air Showers (EAS), Pierre Auger Observatory"
+      ],
+      "keyEquations": [
+        "Expected neutrino interactions = N_neutrinos * P_interaction",
+        "Speed of light in ice: v = c / n (n approx 1.31)",
+        "Simple air shower cascade model: N = 2^n"
+      ],
+      "misconceptionsCorrected": [
+        "Cosmic rays are high-energy charged particles (mostly protons and nuclei), not electromagnetic light.",
+        "Cherenkov radiation occurs when charged particles move faster than light in ice or water, never faster than c in vacuum.",
+        "Gravitational waves are ripples in spacetime, not sound waves traveling through space."
+      ]
+    }
+  ]
+}

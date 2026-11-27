@@ -1,0 +1,334 @@
+{
+  "copyright": "Copyright Nafiuw Ebna Nebir",
+  "sourceNote": "Derived strictly from Bangladesh Space Olympiad Season 4 Final Round Lecture Note, Chapters 5 to 8 Slides, and Model Tests 1 to 3.",
+  "examPattern": {
+    "totalMarks": 100,
+    "durationMinutes": 90,
+    "negativeMarking": false,
+    "parts": [
+      { "part": "A", "name": "MCQ", "questions": 35, "marksEach": 1, "total": 35 },
+      { "part": "B", "name": "Short Questions", "questions": 10, "marksEach": 2, "total": 20 },
+      { "part": "C", "name": "Composition", "questions": 1, "marksEach": 15, "total": 15 },
+      { "part": "D", "name": "Research-Based Problems", "questions": 3, "marksEach": 5, "total": 15 },
+      { "part": "E", "name": "Graphical Representation", "questions": 3, "marksEach": 5, "total": 15 }
+    ]
+  },
+  "badges": [
+    { "id": "spectrum-explorer", "title": "Spectrum Navigator", "description": "Complete the Electromagnetic Spectrum and Multi-Messenger Lab quiz with at least 75% accuracy.", "lab": "spectrum" },
+    { "id": "spectroscopy-analyst", "title": "Light and Relativity Analyst", "description": "Complete the Stellar Spectroscopy and Relativistic Light Lab quiz with at least 75% accuracy.", "lab": "spectroscopy" },
+    { "id": "gravity-architect", "title": "Spacetime and Horizon Architect", "description": "Complete the Solar System Formation and Black Hole Gravity Lab quiz with at least 75% accuracy.", "lab": "disk-gravity" },
+    { "id": "earth-vr-commander", "title": "Relativistic Orbit Commander", "description": "Complete the Earth in VR and Relativistic Orbit Lab quiz with at least 75% accuracy.", "lab": "earth-vr" },
+    { "id": "bso-finalist", "title": "BSO Final Round Scholar", "description": "Earn all four lab badges and complete a Mixed Final Round Challenge.", "lab": "challenge" }
+  ],
+  "labQuizzes": {
+    "spectrum": [
+      {
+        "id": "spec-1",
+        "unit": 8,
+        "type": "MCQ",
+        "question": "Which of these is NOT one of the four cosmic messengers combined in multi-messenger astronomy?",
+        "options": [
+          "Gravitational waves",
+          "Neutrinos",
+          "Sound waves",
+          "Cosmic rays"
+        ],
+        "answerIndex": 2,
+        "explanation": "Multi-messenger astronomy combines electromagnetic radiation (light), gravitational waves, neutrinos, and cosmic rays. Sound waves cannot travel through the vacuum of space."
+      },
+      {
+        "id": "spec-2",
+        "unit": 8,
+        "type": "MCQ",
+        "question": "As you move across the electromagnetic spectrum from radio waves to gamma rays, what happens to wavelength and photon energy?",
+        "options": [
+          "Wavelength lengthens and energy drops",
+          "Wavelength shortens and energy rises",
+          "Both wavelength and energy stay constant",
+          "Wavelength shortens while speed in vacuum drops"
+        ],
+        "answerIndex": 1,
+        "explanation": "From radio (> 10^-1 m) to gamma rays (< 10^-12 m), wavelength shortens while frequency and photon energy increase. All electromagnetic waves travel at c in vacuum."
+      },
+      {
+        "id": "spec-3",
+        "unit": 8,
+        "type": "MCQ",
+        "question": "Short-duration gamma-ray bursts (lasting less than 2 seconds), such as GRB 170817A, are linked to:",
+        "options": [
+          "Collapse of Wolf-Rayet stars",
+          "Ordinary solar flares",
+          "Mergers of two neutron stars, or a neutron star and a black hole",
+          "Comets hitting terrestrial planets"
+        ],
+        "answerIndex": 2,
+        "explanation": "Short GRBs (< 2 s) come from compact binary mergers (kilonovae), which also forge heavy elements like gold and platinum through the r-process. Long GRBs (>= 2 s) come from Wolf-Rayet collapsars."
+      },
+      {
+        "id": "spec-4",
+        "unit": 8,
+        "type": "MCQ",
+        "question": "When a distant star or galaxy moves away from Earth, its emitted light shifts toward:",
+        "options": [
+          "Longer wavelengths (redshift)",
+          "Shorter wavelengths (blueshift)",
+          "Higher vacuum speed than c",
+          "Pure gravitational waves"
+        ],
+        "answerIndex": 0,
+        "explanation": "Receding light sources stretch the observed wavelength toward the red end of the spectrum (Doppler redshift), while approaching sources compress the wavelength (blueshift)."
+      }
+    ],
+    "spectroscopy": [
+      {
+        "id": "star-1",
+        "unit": 5,
+        "type": "MCQ",
+        "question": "A rocket moving at 0.99c fires a laser beam forward. An observer on Earth measures the laser light's speed as:",
+        "options": [
+          "1.99c",
+          "c",
+          "0.01c",
+          "0.99c"
+        ],
+        "answerIndex": 1,
+        "explanation": "Einstein's second postulate states that light in a vacuum travels at c = 299,792,458 m/s for all inertial observers, independent of the motion of the source or observer."
+      },
+      {
+        "id": "star-2",
+        "unit": 5,
+        "type": "MCQ",
+        "question": "What is the Lorentz factor gamma for a relative speed of 0.6c?",
+        "options": [
+          "1.25",
+          "0.80",
+          "1.67",
+          "2.00"
+        ],
+        "answerIndex": 0,
+        "explanation": "Using gamma = 1 / sqrt(1 - v^2/c^2): gamma = 1 / sqrt(1 - 0.36) = 1 / sqrt(0.64) = 1 / 0.8 = 1.25."
+      },
+      {
+        "id": "star-3",
+        "unit": 5,
+        "type": "MCQ",
+        "question": "Why does modern physics generally avoid the older term 'relativistic mass'?",
+        "options": [
+          "Because energy and momentum do not change with speed",
+          "Because rest mass m0 stays constant while energy (E = gamma m0 c^2) and momentum (p = gamma m0 v) increase with speed",
+          "Because massive objects can easily reach c",
+          "Because c varies in vacuum"
+        ],
+        "answerIndex": 1,
+        "explanation": "Per Unit 5 slides and lecture notes, invariant rest mass m0 stays constant; the Lorentz factor enters relativistic momentum and total energy instead."
+      },
+      {
+        "id": "star-4",
+        "unit": 8,
+        "type": "MCQ",
+        "question": "How does analyzing spectral absorption lines in starlight or GRB afterglows help astronomers?",
+        "options": [
+          "It measures the sound waves inside a nebula",
+          "It reveals chemical composition, temperature, and motion through unique atomic fingerprints",
+          "It eliminates the need for telescopes",
+          "It detects dark matter directly through emitted light"
+        ],
+        "answerIndex": 1,
+        "explanation": "Atoms and ions absorb or emit specific wavelengths of light, leaving unique spectral fingerprints that reveal composition, temperature, and line-of-sight velocity."
+      }
+    ],
+    "disk-gravity": [
+      {
+        "id": "grav-1",
+        "unit": 6,
+        "type": "MCQ",
+        "question": "According to general relativity, what affects the geometry of 4D spacetime?",
+        "options": [
+          "Mass only",
+          "Electric charge only",
+          "Mass, energy, pressure, and momentum",
+          "Color and surface temperature only"
+        ],
+        "answerIndex": 2,
+        "explanation": "Saying mass alone curves spacetime is a useful simplification, but in general relativity mass, energy, pressure, and momentum all determine spacetime curvature."
+      },
+      {
+        "id": "grav-2",
+        "unit": 7,
+        "type": "MCQ",
+        "question": "For a non-rotating black hole, the unstable circular photon sphere lies at a radius of:",
+        "options": [
+          "0.5 Rs",
+          "1.5 Rs",
+          "3.0 Rs",
+          "10 Rs"
+        ],
+        "answerIndex": 1,
+        "explanation": "Outside the event horizon (Rs = 2GM/c^2), photons can follow unstable circular orbits at r = 1.5 Rs for a non-rotating Schwarzschild black hole."
+      },
+      {
+        "id": "grav-3",
+        "unit": 7,
+        "type": "MCQ",
+        "question": "At its event horizon, which black hole stretches a falling astronaut more violently?",
+        "options": [
+          "A supermassive black hole",
+          "A stellar-mass black hole",
+          "Both stretch equally",
+          "Neither, because tidal forces vanish at the horizon"
+        ],
+        "answerIndex": 1,
+        "explanation": "Horizon tidal acceleration scales as 1/M^2 (Delta a_h approx Lc^6 / (4G^2 M^2)). A 10-solar-mass black hole produces about 2.06 x 10^8 m/s^2 across 2 m, whereas a 4-million-solar-mass black hole is gentle at its horizon."
+      },
+      {
+        "id": "grav-4",
+        "unit": 6,
+        "type": "MCQ",
+        "question": "In a gravitational microlensing light curve, what can a brief extra brightness spike ('blip') reveal?",
+        "options": [
+          "A planet orbiting the foreground lensing star",
+          "A change in the vacuum speed of light",
+          "A supernova inside our Solar System",
+          "Atmospheric refraction on Earth"
+        ],
+        "answerIndex": 0,
+        "explanation": "An exoplanet orbiting the foreground lens star acts as a secondary mini-lens, producing a brief sharp spike on the otherwise smooth, symmetric microlensing curve."
+      }
+    ],
+    "earth-vr": [
+      {
+        "id": "earth-1",
+        "unit": 6,
+        "type": "MCQ",
+        "question": "Over 24 hours, considering gravitational time dilation only, how does Clock B in geostationary orbit (35,786 km) compare with Clock A at 200 km?",
+        "options": [
+          "Clock B records about 49.22 microseconds less time",
+          "Clock B records about 49.22 microseconds more time",
+          "Both clocks record the exact same elapsed time",
+          "Clock B records 49.22 seconds more time"
+        ],
+        "answerIndex": 1,
+        "explanation": "Clock A loses about 58.31 us/day relative to a distant reference clock, while Clock B loses about 9.09 us/day. Thus Clock B accumulates about 49.22 us more time per day."
+      },
+      {
+        "id": "earth-2",
+        "unit": 6,
+        "type": "MCQ",
+        "question": "For GPS navigation satellites at about 20,200 km altitude, what is the approximate net daily relativistic clock offset that must be corrected?",
+        "options": [
+          "About +38 microseconds per day (+45.7 us from weaker gravity and -7.2 us from orbital speed)",
+          "About -38 microseconds per day",
+          "Zero, because special and general relativity cancel exactly",
+          "About +10 seconds per day"
+        ],
+        "answerIndex": 0,
+        "explanation": "Weaker gravity speeds GPS clocks by about +45.7 us/day while orbital speed slows them by about -7.2 us/day, giving a net +38 us/day. Without correction, positions would drift by roughly 10 km/day."
+      },
+      {
+        "id": "earth-3",
+        "unit": 5,
+        "type": "MCQ",
+        "question": "Why do many cosmic-ray muons created about 15 km above Earth survive all the way to sea level despite a short rest half-life of about 1.5 microseconds?",
+        "options": [
+          "They travel faster than c in vacuum",
+          "Time dilation at about 0.995c (gamma approx 10) slows their moving clocks by roughly tenfold",
+          "Earth's ozone layer creates muons at sea level",
+          "Gravity stops muons from decaying"
+        ],
+        "answerIndex": 1,
+        "explanation": "Moving at about 0.995c gives gamma approx 10, so from Earth's frame the muon's moving clock runs roughly 10 times more slowly (and in the muon's frame the atmosphere is length-contracted)."
+      },
+      {
+        "id": "earth-4",
+        "unit": 8,
+        "type": "MCQ",
+        "question": "What happens when a very high-energy primary cosmic ray strikes a nitrogen or oxygen nucleus in Earth's upper atmosphere?",
+        "options": [
+          "It bounces back into space unchanged",
+          "It triggers an Extensive Air Shower (EAS) of billions of secondary particles including pions and muons",
+          "It turns into a gravitational wave",
+          "It freezes the upper atmosphere"
+        ],
+        "answerIndex": 1,
+        "explanation": "Earth's atmosphere acts as a giant particle detector: the primary cosmic ray triggers a chain reaction cascade (EAS) whose secondary muons and Cherenkov light are detected by arrays like the Pierre Auger Observatory."
+      }
+    ]
+  },
+  "bsoPractice": {
+    "shortQuestions": [
+      {
+        "id": "sq-1",
+        "unit": 5,
+        "marks": 2,
+        "prompt": "State the two postulates of special relativity.",
+        "modelAnswer": "(1) The laws of physics have the same form in every inertial frame of reference. (2) Light in a vacuum travels at the same speed c = 299,792,458 m/s for all inertial observers, whatever the motion of the source or observer."
+      },
+      {
+        "id": "sq-2",
+        "unit": 6,
+        "marks": 2,
+        "prompt": "Give two limitations of the bowling-ball-on-a-trampoline analogy of spacetime.",
+        "modelAnswer": "(1) A trampoline is a two-dimensional surface whereas spacetime is four-dimensional and includes time. (2) The smaller ball rolls toward the dip only because Earth's gravity pulls it downward, so the analogy uses gravity to illustrate gravity."
+      },
+      {
+        "id": "sq-3",
+        "unit": 7,
+        "marks": 2,
+        "prompt": "Why can a supermassive black hole be gentler at its event horizon than a stellar-mass black hole?",
+        "modelAnswer": "(1) At the event horizon, radial tidal acceleration scales inversely with mass squared: Delta a_h approx Lc^6 / (4G^2 M^2). (2) Because a supermassive black hole has a much larger radius Rs, the gravitational gradient across an astronaut at the horizon is comparatively weak."
+      },
+      {
+        "id": "sq-4",
+        "unit": 8,
+        "marks": 2,
+        "prompt": "Why can neutrinos be traced back to their cosmic sources while cosmic rays usually cannot?",
+        "modelAnswer": "(1) Neutrinos have no electric charge, so galactic magnetic fields do not bend their paths and they travel in straight lines from their source. (2) Cosmic rays are electrically charged particles whose trajectories are deflected and scrambled by magnetic fields."
+      }
+    ],
+    "researchProblems": [
+      {
+        "id": "rp-1",
+        "unit": 5,
+        "marks": 5,
+        "prompt": "A research probe travels to a distant star at a constant 0.6c. Its on-board clock records 3.0 years for the outward journey. Calculate (a) the Lorentz factor, (b) the journey time on Earth clocks, and (c) the difference between the two clocks.",
+        "expectedNumeric": 3.75,
+        "unitLabel": "years (Earth time)",
+        "tolerance": 0.05,
+        "steps": [
+          "Given: v = 0.6c, proper time Delta tau = 3.0 years.",
+          "(a) gamma = 1 / sqrt(1 - 0.6^2) = 1 / sqrt(0.64) = 1 / 0.8 = 1.25.",
+          "(b) Delta t = gamma * Delta tau = 1.25 * 3.0 = 3.75 years.",
+          "(c) Difference = 3.75 - 3.0 = 0.75 years (about 9 months)."
+        ]
+      },
+      {
+        "id": "rp-2",
+        "unit": 7,
+        "marks": 5,
+        "prompt": "Astronomers discover a non-rotating black hole of 10 solar masses (1 M_sun = 1.989 x 10^30 kg; G = 6.674 x 10^-11 m^3 kg^-1 s^-2; c = 3.00 x 10^8 m/s). Calculate (a) its Schwarzschild radius Rs in km, (b) its photon sphere radius in km, and (c) Rs if its mass doubled to 20 solar masses.",
+        "expectedNumeric": 29.5,
+        "unitLabel": "km (Rs for 10 M_sun)",
+        "tolerance": 0.4,
+        "steps": [
+          "(a) Rs = 2GM / c^2 = 2 * 6.674e-11 * 1.989e31 / (3.00e8)^2 approx 2.95 x 10^4 m = 29.5 km.",
+          "(b) Photon sphere radius = 1.5 * Rs approx 44.2 km.",
+          "(c) Because Rs is directly proportional to M, doubling mass to 20 solar masses doubles Rs to about 59.0 km."
+        ]
+      },
+      {
+        "id": "rp-3",
+        "unit": 8,
+        "marks": 5,
+        "prompt": "In a simple extensive air shower model, every particle creates 2 new particles per collision generation (N = 2^n). After how many generations n does the shower first exceed 1 billion (10^9) particles?",
+        "expectedNumeric": 30,
+        "unitLabel": "generations",
+        "tolerance": 0.1,
+        "steps": [
+          "Evaluate powers of 2: 2^20 = 1,048,576.",
+          "2^29 approx 5.37 x 10^8 (still below 10^9).",
+          "2^30 = 1,073,741,824 (approx 1.07 x 10^9), so the shower first exceeds 1 billion particles after 30 generations."
+        ]
+      }
+    ]
+  }
+}

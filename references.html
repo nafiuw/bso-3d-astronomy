@@ -1,0 +1,81 @@
+<!-- Copyright Nafiuw Ebna Nebir -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Verified scientific references, NASA, ESA, IAU, LIGO, IceCube, and Pierre Auger sources, and syllabus accuracy summary." />
+  <meta name="author" content="Nafiuw Ebna Nebir" />
+  <meta name="copyright" content="Copyright Nafiuw Ebna Nebir" />
+  <title>Scientific References &amp; Accuracy - BSO 3D Astronomy Lab</title>
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true">3D</span><span>BSO 3D Astronomy Lab</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="labs/spectrum.html">EM Spectrum</a>
+        <a href="labs/spectroscopy.html">Spectroscopy</a>
+        <a href="labs/disk-gravity.html">Disk &amp; Gravity</a>
+        <a href="labs/earth-vr.html">Earth VR</a>
+        <a href="challenge.html">Challenge Mode</a>
+        <a href="references.html" aria-current="page">References</a>
+      </nav>
+      <div class="header-actions">
+        <button id="open-starmap-btn" type="button" class="btn btn-sm">Star Map</button>
+        <button id="toggle-reduced-motion" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Reduced Motion</button>
+        <button id="toggle-low-perf" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Low-Perf Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-container">
+    <h1>Scientific References &amp; Content Accuracy Review</h1>
+    <p>Every equation, numerical example, and quiz item on this site is cross-checked against the authoritative BSO Season 4 Secondary Final Round materials and verified institutional astronomy references.</p>
+
+    <section aria-labelledby="primary-heading" style="margin-bottom:28px;">
+      <h2 id="primary-heading">Primary Authoritative Syllabus Sources</h2>
+      <div id="primary-sources-host" class="card-grid"></div>
+    </section>
+
+    <section class="card" aria-labelledby="external-heading" style="margin-bottom:28px;">
+      <h2 id="external-heading">Verified Institutional &amp; Textbook References</h2>
+      <div style="overflow-x:auto;">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Organization</th>
+              <th>Resource</th>
+              <th>Syllabus &amp; Lab Relevance</th>
+            </tr>
+          </thead>
+          <tbody id="external-references-host"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="accuracy-heading">
+      <h2 id="accuracy-heading">Visualization Aid vs. Scientifically Constrained Disclosure</h2>
+      <p>
+        In every 3D lab, simplified artistic elements (such as compressed orbital scales, 2D spacetime curvature wireframes, and stylized planetary climate gradients) are explicitly labeled as <strong>Visualization Aids</strong>. All equations, constants (<span class="formula">c = 299,792,458 m/s</span>, <span class="formula">G = 6.67430 x 10^-11 m^3 kg^-1 s^-2</span>), Lorentz factors, Schwarzschild radii, horizon tidal accelerations, and GPS time-dilation offsets are computed directly from the BSO Season 4 syllabus formulas.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Copyright Nafiuw Ebna Nebir.</span>
+      <span><a href="index.html">Back to Observatory Hub</a></span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/pages/referencesPage.js"></script>
+</body>
+</html>

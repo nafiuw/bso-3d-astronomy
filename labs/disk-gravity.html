@@ -1,0 +1,123 @@
+<!-- Copyright Nafiuw Ebna Nebir -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Interactive 3D Solar System Formation Protoplanetary Disk and Units 6-7 Black Hole Spacetime Lab." />
+  <meta name="author" content="Nafiuw Ebna Nebir" />
+  <meta name="copyright" content="Copyright Nafiuw Ebna Nebir" />
+  <title>Solar System Formation &amp; Black Hole Gravity Lab - BSO 3D Astronomy Lab</title>
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.169.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.169.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="brand"><span class="brand-mark" aria-hidden="true">3D</span><span>BSO 3D Astronomy Lab</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="spectrum.html">EM Spectrum</a>
+        <a href="spectroscopy.html">Spectroscopy</a>
+        <a href="disk-gravity.html" aria-current="page">Disk &amp; Gravity</a>
+        <a href="earth-vr.html">Earth VR</a>
+        <a href="../challenge.html">Challenge Mode</a>
+        <a href="../references.html">References</a>
+      </nav>
+      <div class="header-actions">
+        <button id="open-starmap-btn" type="button" class="btn btn-sm">Star Map</button>
+        <button id="toggle-reduced-motion" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Reduced Motion</button>
+        <button id="toggle-low-perf" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Low-Perf Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-container">
+    <div class="badge-row">
+      <span class="badge badge-unit">Units 6 &amp; 7: General Relativity &amp; Black Holes</span>
+      <span class="badge badge-science">Scientifically Constrained: Rs = 2GM/c^2, 1.5 Rs Photon Sphere, Delta a_h ~ 1/M^2</span>
+      <span class="badge badge-aid">Visualization Aid: Compressed Disk Timescale &amp; 2D Curvature Wireframe</span>
+    </div>
+    <h1>Solar System Formation &amp; Black Hole Gravity Lab</h1>
+    <p>Explore particle-based protoplanetary disk accretion with a time scrubber, then switch to Black Hole Horizon mode to compare stellar-mass and supermassive tidal forces.</p>
+
+    <div class="lab-layout">
+      <section class="viewport-card" aria-label="3D Disk and Black Hole viewport">
+        <div id="scene-canvas" class="canvas-host"></div>
+        <div id="scene-caption" class="caption-bar" aria-live="polite">Loading 3D gravity simulation...</div>
+      </section>
+
+      <aside class="control-drawer" aria-label="Simulation controls">
+        <div class="control-group">
+          <label class="control-label" for="gravity-mode-select"><span>Simulation Mode</span></label>
+          <select id="gravity-mode-select">
+            <option value="disk">Solar System Formation (Protoplanetary Disk)</option>
+            <option value="blackhole">Black Hole Horizon &amp; Spacetime Curvature (Units 6-7)</option>
+          </select>
+        </div>
+
+        <div id="disk-controls" class="control-group">
+          <label class="control-label" for="time-scrubber">
+            <span>Disk Evolution Time Scrubber</span>
+            <span id="time-scrubber-val" class="control-value">2.5 Myr</span>
+          </label>
+          <input id="time-scrubber" type="range" min="0" max="1" step="0.02" value="0.25" />
+          <div class="telemetry-box" style="margin-top:10px;">
+            <span class="label">Formation Stage</span>
+            <span id="formation-stage-val" class="value">Planetesimal Accretion</span>
+          </div>
+          <p style="font-size:0.84rem;margin-top:10px;">
+            <strong>Scientifically Constrained:</strong> Inner particles orbit faster than outer particles (Keplerian differential rotation) and the cloud flattens via angular momentum conservation.<br />
+            <strong>Simplified Visualization Aid:</strong> Dust particle count, planet radii, and accretion timescale are compressed for smooth real-time playback.
+          </p>
+        </div>
+
+        <div id="bh-controls" class="control-group" hidden>
+          <label class="control-label" for="bh-mass-slider">
+            <span>Black Hole Mass (Log10 Solar Masses)</span>
+            <span id="bh-mass-val" class="control-value">10 M_sun</span>
+          </label>
+          <input id="bh-mass-slider" type="range" min="1" max="6.6" step="0.1" value="1" />
+          <div class="telemetry-grid">
+            <div class="telemetry-box"><span class="label">Schwarzschild Rs</span><span id="rs-val" class="value">29.53 km</span></div>
+            <div class="telemetry-box"><span class="label">Photon Sphere (1.5 Rs)</span><span id="photon-sphere-val" class="value">44.30 km</span></div>
+          </div>
+          <div class="telemetry-box" style="margin-top:10px;">
+            <span class="label">Horizon Tidal Stretch (L = 2 m)</span>
+            <span id="tidal-horizon-val" class="value">2.06e+8 m/s^2</span>
+          </div>
+          <p style="font-size:0.84rem;margin-top:10px;">
+            Notice how increasing mass from 10 M_sun to 4 million M_sun (Sagittarius A*) dramatically reduces tidal stretching at the event horizon because <span class="formula">Delta a_h ~ 1/M^2</span>.
+          </p>
+        </div>
+      </aside>
+    </div>
+
+    <section class="quiz-section" aria-labelledby="lab-quiz-title">
+      <h2 id="lab-quiz-title">Lab 3 Challenge Check (Units 6 &amp; 7)</h2>
+      <div id="lab-quiz-host"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Copyright Nafiuw Ebna Nebir.</span>
+      <span><a href="../index.html">Back to Observatory Hub</a> | <a href="../references.html">References</a></span>
+    </div>
+  </footer>
+
+  <script type="module" src="../js/scenes/diskGravityScene.js"></script>
+</body>
+</html>

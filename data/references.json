@@ -1,0 +1,82 @@
+{
+  "copyright": "Copyright Nafiuw Ebna Nebir",
+  "primarySyllabusSources": [
+    {
+      "title": "Bangladesh Space Olympiad Season 4 - Secondary Final Round Lecture Note (Units 5 to 8)",
+      "author": "Mir Shahriar Aziz Pulok, Bangladesh Space Research Society (BSRS)",
+      "scope": "Definitive equations, worked examples, Question Pattern Guideline, and Model Tests 1 to 3."
+    },
+    {
+      "title": "BSO Season 4 Class Slides: Chapters 5 to 8 (Special Relativity, General Relativity, Black Holes, Multi-Messenger Astronomy)",
+      "author": "SpaceSchoolBD / Bangladesh Space Olympiad Season 4 Faculty",
+      "scope": "Definitive topic scope, conceptual checkpoints, and misconception checks."
+    },
+    {
+      "title": "Bangladesh Space Olympiad Season 4 Preparation Guidebook - Secondary Category",
+      "author": "Bangladesh Space Research Society (BSRS), Editorial Board including Nafiuw Ebna Nebir",
+      "scope": "Supporting Bengali textbook and sample MCQ bank."
+    }
+  ],
+  "externalReferences": [
+    {
+      "organization": "NASA Science",
+      "title": "Tour of the Electromagnetic Spectrum",
+      "url": "https://science.nasa.gov/ems/",
+      "relevance": "Electromagnetic spectrum bands, wavelengths, and astronomical observations (Unit 8 and Spectrum Lab)."
+    },
+    {
+      "organization": "NASA Science (James Webb Space Telescope)",
+      "title": "Spectroscopy 101 - Light and Matter",
+      "url": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-light-and-matter/",
+      "relevance": "Atomic absorption and emission spectra and chemical fingerprinting (Spectroscopy Lab)."
+    },
+    {
+      "organization": "NASA Science",
+      "title": "Black Hole Basics and Anatomy",
+      "url": "https://science.nasa.gov/universe/black-holes/anatomy/",
+      "relevance": "Event horizon, photon sphere, accretion disk, and black hole types (Unit 7 and Gravity Lab)."
+    },
+    {
+      "organization": "Event Horizon Telescope (EHT) Collaboration",
+      "title": "First M87* (2019) and Sagittarius A* (2022) Black Hole Shadow Results",
+      "url": "https://eventhorizontelescope.org/blog/astronomers-reveal-first-image-black-hole-heart-our-galaxy",
+      "relevance": "Observational black hole shadow images of M87* and Sgr A* (Unit 7)."
+    },
+    {
+      "organization": "LIGO Scientific Collaboration",
+      "title": "GW170817 Multi-Messenger Observations of a Binary Neutron Star Merger",
+      "url": "https://ligo.org/science-summaries/gw170817mma/",
+      "relevance": "Gravitational wave and short gamma-ray burst kilonova detection (Unit 8)."
+    },
+    {
+      "organization": "IceCube Neutrino Observatory",
+      "title": "Neutrino Astronomy and Multi-Messenger Searches",
+      "url": "https://icecube.wisc.edu/news/research/2017/10/no-neutrino-emission-from-binary-neutron-star-merger/",
+      "relevance": "Antarctic cubic-kilometer ice detector and Cherenkov radiation physics (Unit 8)."
+    },
+    {
+      "organization": "Pierre Auger Observatory",
+      "title": "Hybrid Detector for Ultra-High-Energy Cosmic Rays",
+      "url": "https://www.auger.org/observatory/hybrid-detector",
+      "relevance": "Water-Cherenkov surface array and fluorescence telescopes for extensive air showers (Unit 8)."
+    },
+    {
+      "organization": "European Space Agency (ESA)",
+      "title": "Gaia Mission Overview and Factsheet",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-factsheet",
+      "relevance": "High-precision astrometry and stellar mapping reference."
+    },
+    {
+      "organization": "International Astronomical Union (IAU)",
+      "title": "Commission F2 Official Working Definition of an Exoplanet",
+      "url": "https://www.iau.org/CommissionF2/CommissionF2/Documents.aspx",
+      "relevance": "International astronomical nomenclature and planetary mass boundary standards."
+    },
+    {
+      "organization": "OpenStax (Rice University)",
+      "title": "Astronomy 2e (Peer-Reviewed Open Textbook)",
+      "url": "https://openstax.org/details/books/astronomy-2e",
+      "relevance": "Standard introductory astronomy reference for spectroscopy, solar system formation, relativity, and black holes."
+    }
+  ]
+}

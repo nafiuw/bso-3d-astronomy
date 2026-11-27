@@ -1,0 +1,130 @@
+<!-- Copyright Nafiuw Ebna Nebir -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Interactive 3D Stellar Spectroscopy Lab with real-time absorption and emission lines and Unit 5 Special Relativity telemetry." />
+  <meta name="author" content="Nafiuw Ebna Nebir" />
+  <meta name="copyright" content="Copyright Nafiuw Ebna Nebir" />
+  <title>Stellar Spectroscopy Lab - BSO 3D Astronomy Lab</title>
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.169.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.169.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="brand"><span class="brand-mark" aria-hidden="true">3D</span><span>BSO 3D Astronomy Lab</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="spectrum.html">EM Spectrum</a>
+        <a href="spectroscopy.html" aria-current="page">Spectroscopy</a>
+        <a href="disk-gravity.html">Disk &amp; Gravity</a>
+        <a href="earth-vr.html">Earth VR</a>
+        <a href="../challenge.html">Challenge Mode</a>
+        <a href="../references.html">References</a>
+      </nav>
+      <div class="header-actions">
+        <button id="open-starmap-btn" type="button" class="btn btn-sm">Star Map</button>
+        <button id="toggle-reduced-motion" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Reduced Motion</button>
+        <button id="toggle-low-perf" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Low-Perf Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-container">
+    <div class="badge-row">
+      <span class="badge badge-unit">Units 5 &amp; 8: Special Relativity &amp; Spectral Fingerprints</span>
+      <span class="badge badge-science">Scientifically Constrained: Reference Atomic Wavelengths &amp; Lorentz Factor</span>
+      <span class="badge badge-aid">Visualization Aid: Stylized 3D Photosphere &amp; Photon Particles</span>
+    </div>
+    <h1>Stellar Spectroscopy &amp; Relativistic Light Lab</h1>
+    <p>Adjust stellar temperature, elemental composition, and relative velocity to observe absorption and emission lines in real time.</p>
+
+    <div class="lab-layout">
+      <section class="viewport-card" aria-label="3D Star and Spectroscope viewport">
+        <div id="scene-canvas" class="canvas-host" style="height:360px;"></div>
+        <div style="padding:14px 16px;background:#070c18;border-top:1px solid var(--border-subtle);">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <strong style="font-size:0.88rem;">Real-Time Optical Spectroscope (380 nm to 720 nm)</strong>
+            <span class="formula">c = 299,792,458 m/s</span>
+          </div>
+          <canvas id="spectroscope-canvas" class="spectroscope-canvas" width="760" height="120" role="img" aria-label="Real-time optical spectrum showing absorption or emission lines"></canvas>
+        </div>
+        <div id="scene-caption" class="caption-bar" aria-live="polite">Loading spectroscope...</div>
+      </section>
+
+      <aside class="control-drawer" aria-label="Spectroscopy controls">
+        <div class="control-group">
+          <label class="control-label" for="temp-slider">
+            <span>Stellar Surface Temperature</span>
+            <span id="temp-val" class="control-value">5,800 K</span>
+          </label>
+          <input id="temp-slider" type="range" min="3000" max="15000" step="100" value="5800" />
+          <div class="telemetry-grid">
+            <div class="telemetry-box"><span class="label">Wien Peak</span><span id="peak-lambda-val" class="value">500 nm</span></div>
+            <div class="telemetry-box"><span class="label">Lorentz Factor</span><span id="spec-gamma-val" class="value">1.000</span></div>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label class="control-label" for="element-select"><span>Dominant Element</span></label>
+          <select id="element-select">
+            <option value="hydrogen">Hydrogen (Balmer Series)</option>
+            <option value="helium">Helium (He I)</option>
+            <option value="sodium">Sodium (Na I Doublet)</option>
+            <option value="calcium">Ionized Calcium (Ca II H &amp; K)</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label class="control-label" for="spectrum-mode-select"><span>Spectroscope Mode</span></label>
+          <select id="spectrum-mode-select">
+            <option value="absorption">Absorption Lines (Dark lines on continuum)</option>
+            <option value="emission">Emission Lines (Bright lines on dark background)</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label class="control-label" for="rel-speed-slider">
+            <span>Radial Velocity (v/c)</span>
+            <span id="rel-speed-val" class="control-value">+0.00c</span>
+          </label>
+          <input id="rel-speed-slider" type="range" min="-0.15" max="0.15" step="0.01" value="0" />
+        </div>
+
+        <div class="control-group">
+          <h3 style="margin-bottom:6px;">Labeled Reference Lines</h3>
+          <ul id="reference-lines-list" style="margin:0;padding-left:18px;font-size:0.86rem;color:var(--text-secondary);"></ul>
+        </div>
+      </aside>
+    </div>
+
+    <section class="quiz-section" aria-labelledby="lab-quiz-title">
+      <h2 id="lab-quiz-title">Lab 2 Challenge Check (Units 5 &amp; 8)</h2>
+      <div id="lab-quiz-host"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Copyright Nafiuw Ebna Nebir.</span>
+      <span><a href="../index.html">Back to Observatory Hub</a> | <a href="../references.html">References</a></span>
+    </div>
+  </footer>
+
+  <script type="module" src="../js/scenes/spectroscopyScene.js"></script>
+</body>
+</html>

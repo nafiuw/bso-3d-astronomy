@@ -1,0 +1,114 @@
+<!-- Copyright Nafiuw Ebna Nebir -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="WebXR-ready 3D Earth with crust, atmosphere, climate thermal visualization, GPS relativistic orbit clocks, and cosmic-ray muon air showers." />
+  <meta name="author" content="Nafiuw Ebna Nebir" />
+  <meta name="copyright" content="Copyright Nafiuw Ebna Nebir" />
+  <title>Earth as a Planet in VR - BSO 3D Astronomy Lab</title>
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.169.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.169.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="brand"><span class="brand-mark" aria-hidden="true">3D</span><span>BSO 3D Astronomy Lab</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="spectrum.html">EM Spectrum</a>
+        <a href="spectroscopy.html">Spectroscopy</a>
+        <a href="disk-gravity.html">Disk &amp; Gravity</a>
+        <a href="earth-vr.html" aria-current="page">Earth VR</a>
+        <a href="../challenge.html">Challenge Mode</a>
+        <a href="../references.html">References</a>
+      </nav>
+      <div class="header-actions">
+        <button id="open-starmap-btn" type="button" class="btn btn-sm">Star Map</button>
+        <button id="toggle-reduced-motion" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Reduced Motion</button>
+        <button id="toggle-low-perf" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Low-Perf Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-container">
+    <div class="badge-row">
+      <span class="badge badge-unit">Units 5, 6 &amp; 8: GPS Relativity, Atmosphere &amp; Cosmic-Ray Muons</span>
+      <span class="badge badge-science">WebXR VR + Desktop/Mobile Fallback</span>
+      <span class="badge badge-aid">Visualization Aid: Stylized Orbit Altitude &amp; Thermal Climate Overlay</span>
+    </div>
+    <h1>Earth as a Planet &amp; Relativistic Orbit in VR</h1>
+    <p>Inspect Earth's crust, protective atmosphere and ozone shield, climate thermal layer, GPS relativistic satellite clock offsets, and 15 km cosmic-ray muon showers.</p>
+
+    <div class="lab-layout">
+      <section class="viewport-card" aria-label="WebXR Earth 3D viewport">
+        <div id="scene-canvas" class="canvas-host"></div>
+        <div id="scene-caption" class="caption-bar" aria-live="polite">Loading Earth VR scene...</div>
+      </section>
+
+      <aside class="control-drawer" aria-label="Earth VR and layer controls">
+        <div class="control-group">
+          <h3 style="margin-bottom:8px;">WebXR Virtual Reality</h3>
+          <label class="control-label" for="vr-mode-select"><span>VR Locomotion Mode</span></label>
+          <select id="vr-mode-select" style="margin-bottom:10px;">
+            <option value="local-floor">Room-Scale (Trigger Teleport)</option>
+            <option value="local">Seated Mode (Comfort Snap-Turn)</option>
+          </select>
+          <button id="enter-vr-btn" type="button" class="btn btn-vr" style="width:100%;">Checking WebXR...</button>
+          <div id="vr-status-banner" class="vr-status-banner" role="status" aria-live="polite">
+            Detecting WebXR headset support...
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h3 style="margin-bottom:8px;">Toggleable Planet &amp; Relativity Layers</h3>
+          <div style="display:grid;gap:8px;">
+            <button id="toggle-crust" type="button" class="btn btn-sm btn-toggle" aria-pressed="true">Crust &amp; Oceans Layer</button>
+            <button id="toggle-atmosphere" type="button" class="btn btn-sm btn-toggle" aria-pressed="true">Atmosphere &amp; Ozone Shield (Unit 8)</button>
+            <button id="toggle-climate" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Climate Thermal Visualization (Aid)</button>
+            <button id="toggle-gps" type="button" class="btn btn-sm btn-toggle" aria-pressed="true">GPS Relativistic Orbit (Unit 6)</button>
+            <button id="toggle-muons" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Cosmic-Ray Muon Shower (Units 5 &amp; 8)</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h3 style="margin-bottom:6px;">Unit 6 Relativistic Clock Telemetry</h3>
+          <div class="telemetry-grid">
+            <div class="telemetry-box"><span class="label">GPS GR Offset</span><span class="value">+45.7 us/day</span></div>
+            <div class="telemetry-box"><span class="label">GPS SR Offset</span><span class="value">-7.2 us/day</span></div>
+            <div class="telemetry-box"><span class="label">Net GPS Offset</span><span class="value">+38 us/day</span></div>
+            <div class="telemetry-box"><span class="label">GEO vs 200 km</span><span class="value">+49.22 us/day</span></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <section class="quiz-section" aria-labelledby="lab-quiz-title">
+      <h2 id="lab-quiz-title">Lab 4 Challenge Check (Units 5, 6 &amp; 8)</h2>
+      <div id="lab-quiz-host"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Copyright Nafiuw Ebna Nebir.</span>
+      <span><a href="../index.html">Back to Observatory Hub</a> | <a href="../references.html">References</a></span>
+    </div>
+  </footer>
+
+  <script type="module" src="../js/scenes/earthVrScene.js"></script>
+</body>
+</html>

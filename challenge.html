@@ -1,0 +1,77 @@
+<!-- Copyright Nafiuw Ebna Nebir -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BSO Season 4 Final Round Challenge Mode with MCQs, 2-sentence short questions, research-based problems, and badges." />
+  <meta name="author" content="Nafiuw Ebna Nebir" />
+  <meta name="copyright" content="Copyright Nafiuw Ebna Nebir" />
+  <title>Challenge Mode - BSO 3D Astronomy Lab</title>
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true">3D</span><span>BSO 3D Astronomy Lab</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="labs/spectrum.html">EM Spectrum</a>
+        <a href="labs/spectroscopy.html">Spectroscopy</a>
+        <a href="labs/disk-gravity.html">Disk &amp; Gravity</a>
+        <a href="labs/earth-vr.html">Earth VR</a>
+        <a href="challenge.html" aria-current="page">Challenge Mode</a>
+        <a href="references.html">References</a>
+      </nav>
+      <div class="header-actions">
+        <button id="open-starmap-btn" type="button" class="btn btn-sm">Star Map</button>
+        <button id="toggle-reduced-motion" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Reduced Motion</button>
+        <button id="toggle-low-perf" type="button" class="btn btn-sm btn-toggle" aria-pressed="false">Low-Perf Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-container">
+    <div class="badge-row">
+      <span class="badge badge-unit">BSO Season 4 Final Round Pattern</span>
+      <span class="badge badge-science">100 Marks | 90 Minutes | No Negative Marking</span>
+    </div>
+    <h1>BSO Season 4 Challenge Mode (Units 5 to 8)</h1>
+    <p>Practice with authentic Olympiad question patterns from the Secondary Final Round Lecture Note and Model Tests 1 to 3.</p>
+
+    <section class="quiz-section" aria-labelledby="mixed-mcq-heading" style="margin-top:16px;">
+      <h2 id="mixed-mcq-heading">Part A: Mixed Final Round MCQs</h2>
+      <div id="mixed-mcq-host"></div>
+    </section>
+
+    <section style="margin-top:32px;" aria-labelledby="short-q-heading">
+      <h2 id="short-q-heading">Part B: 2-Sentence Short Questions (2 Marks Each)</h2>
+      <div id="short-questions-host" class="card-grid"></div>
+    </section>
+
+    <section style="margin-top:32px;" aria-labelledby="research-p-heading">
+      <h2 id="research-p-heading">Part D: Research-Based Numerical Problems (5 Marks Each)</h2>
+      <div id="research-problems-host" class="card-grid"></div>
+    </section>
+
+    <section style="margin-top:32px;" aria-labelledby="badges-heading">
+      <h2 id="badges-heading">Achievement Badges</h2>
+      <div id="challenge-badges-host" class="card-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Copyright Nafiuw Ebna Nebir.</span>
+      <span><a href="index.html">Back to Observatory Hub</a> | <a href="references.html">References</a></span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/pages/challengePage.js"></script>
+</body>
+</html>
